@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UKM Film</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">UKM FILM</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#divisions">Divisions</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <h1>Stories That Move</h1>
+        <p>A collective of filmmakers crafting visual narratives</p>
+        <a href="#works" class="cta">View Our Works</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-content">
+        <div class="about-text">
+          <h3>Where Stories Begin</h3>
+          <p>
+            We are a community of storytellers united by a singular vision: to
+            create films that resonate, challenge, and inspire. Since our
+            founding, we've been dedicated to the craft of visual storytelling.
+          </p>
+          <p>
+            Every frame we capture, every story we tell, is an exploration of
+            the human experience through the lens of cinema.
+          </p>
+          <p class="timeline-year">EST. 2025</p>
+        </div>
+        <div class="about-image"></div>
+      </div>
+    </section>
+
+    <section id="works">
+      <h2 class="section-title">Selected Works</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="images/UNEXPECTED REVISED-Cover.jpg"
+              alt="UNEXPECTED Poster"
+            />
+          </div>
+          <div class="project-info">
+            <h3>UNEXPECTED</h3>
+            <p class="project-meta">Slice of Life · 2025</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="assets/images/silent-echoes.jpg"
+              alt="Silent Echoes Poster"
+            />
+          </div>
+          <div class="project-info">
+            <h3>Silent Echoes</h3>
+            <p class="project-meta">Documentary · 2024</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="assets/images/between-light.jpg"
+              alt="Between Light Poster"
+            />
+          </div>
+          <div class="project-info">
+            <h3>Between Light</h3>
+            <p class="project-meta">Experimental · 2023</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="assets/images/the-last-frame.jpg"
+              alt="The Last Frame Poster"
+            />
+          </div>
+          <div class="project-info">
+            <h3>The Last Frame</h3>
+            <p class="project-meta">Short Film · 2023</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image"></div>
+          <div class="project-info">
+            <h3>Voices Unheard</h3>
+            <p class="project-meta">Documentary · 2023</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image"></div>
+          <div class="project-info">
+            <h3>Midnight Sessions</h3>
+            <p class="project-meta">Music Video · 2022</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="divisions">
+      <h2 class="section-title">Our Divisions</h2>
+      <div class="divisions-grid">
+        <div class="division-card" onclick="openModal('directing')">
+          <h3>Directing</h3>
+          <p>
+            Visionaries who shape narrative and guide the creative vision from
+            concept to screen
+          </p>
+        </div>
+        <div class="division-card" onclick="openModal('cinematography')">
+          <h3>Cinematography</h3>
+          <p>
+            Masters of light and composition who paint stories through the
+            camera lens
+          </p>
+        </div>
+        <div class="division-card" onclick="openModal('editing')">
+          <h3>Editing</h3>
+          <p>
+            Craftsmen of rhythm and pace who sculpt raw footage into compelling
+            narratives
+          </p>
+        </div>
+        <div class="division-card" onclick="openModal('scriptwriting')">
+          <h3>Scriptwriting</h3>
+          <p>
+            Architects of story who build worlds and characters that resonate
+          </p>
+        </div>
+        <div class="division-card" onclick="openModal('production')">
+          <h3>Production</h3>
+          <p>
+            The backbone of every project, managing logistics and bringing
+            visions to life
+          </p>
+        </div>
+        <div class="division-card" onclick="openModal('creative')">
+          <h3>Creative & Media</h3>
+          <p>
+            Strategists who amplify our work through design, social presence,
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="divisionModal">
+      <div class="modal-content">
+        <button class="modal-close" onclick="closeModal()">×</button>
+        <div class="modal-header">
+          <h2 id="modalTitle">Directing</h2>
+          <p class="division-subtitle" id="modalSubtitle">
+            Visionaries who shape narrative
+          </p>
+        </div>
+        <div class="modal-body">
+          <div class="members-grid" id="membersGrid">
+            <!-- Members will be populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="achievements">
+      <h2 class="section-title">Recognition</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2025</div>
+          <h3 class="timeline-title">Achievement is Coming Soon!</h3>
+          <p class="timeline-desc">Coming Soon! · "COming Soon!"</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="bts">
+      <h2 class="section-title">Behind the Scenes</h2>
+      <div class="gallery">
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Get in Touch</h2>
+      <div class="contact-content">
+        <p>
+          We're always looking for passionate storytellers to join our
+          collective.
+        </p>
+        <a href="mailto:hello@ukmfilm.org" class="contact-email">@ukmfilm.</a>
+        <div class="social-links">
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">Vimeo</a>
+        </div>
+      </div>
+    </section>
+    <script src="assets/script.js"></script>
+  </body>
+</html>
