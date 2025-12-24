@@ -1,61 +1,62 @@
 // Division data
 const divisionsData = {
+  president: {
+    title: "President & Vice President",
+    subtitle: "Leading the vision",
+    members: [
+      {
+        name: "Brilliant Habib",
+        role: "President",
+        bio: "Leads the organization, defines its direction, and coordinates all divisions toward shared goals.",
+      },
+      {
+        name: "Zansen Santoso",
+        role: "Vice President",
+        bio: "Assists the President and maintains smooth coordination across all divisions.",
+      },
+    ],
+    exhibition: {
+      title: "Screening & Exhibition",
+      subtitle: "Showcasing stories on the big screen",
+      members: [
+        {
+          name: "Coming Soon!",
+          role: "Director of Exhibitipn",
+          bio: "Organizes film screenings, exhibitions, and public showcases of the organization’s works.",
+        },
+      ],
+    },
+  },
   directing: {
-    title: "Directing",
+    title: "Directing and Producing",
     subtitle: "Visionaries who shape narrative and guide the creative vision",
     members: [
       {
-        name: "Sarah Martinez",
+        name: "Bimo Davin Wibisono",
         role: "Director",
         bio: "Specializes in character-driven narratives with a focus on intimate storytelling and emotional depth.",
-      },
-      {
-        name: "Alex Chen",
-        role: "Director",
-        bio: "Known for experimental approaches and visual poetry, pushing the boundaries of conventional filmmaking.",
-      },
-      {
-        name: "Maya Putri",
-        role: "Assistant Director",
-        bio: "Emerging voice in documentary filmmaking with a passion for social impact stories.",
       },
     ],
   },
   cinematography: {
-    title: "Cinematography",
-    subtitle:
-      "Masters of light and composition who paint stories through the lens",
+    title: "Exhibition",
+    subtitle: "Showcasing stories on the big screen",
     members: [
       {
-        name: "James Wong",
-        role: "Director of Photography",
-        bio: "Expert in natural lighting and atmospheric compositions with experience in festival-winning shorts.",
-      },
-      {
-        name: "Lisa Kumar",
-        role: "Cinematographer",
-        bio: "Passionate about color theory and visual mood, bringing stories to life through carefully crafted frames.",
-      },
-      {
-        name: "David Santos",
-        role: "Camera Operator",
-        bio: "Specializes in dynamic camera movement and creating visual rhythm that enhances narrative flow.",
+        name: "Coming Soon!",
+        role: "Director of Exhibition",
+        bio: "Responsible for organizing film screenings, exhibitions, and public showcases of the organization’s works.",
       },
     ],
   },
   editing: {
-    title: "Editing",
+    title: "Videography & Editing",
     subtitle: "Craftsmen of rhythm and pace who sculpt raw footage",
     members: [
       {
         name: "Hafiz Daffa",
         role: "Lead Editor",
         bio: "Master of pacing and emotional timing, with a keen eye for finding the story in the footage.",
-      },
-      {
-        name: "Kevin Tan",
-        role: "Editor",
-        bio: "Specializes in sound design integration and creating seamless transitions between scenes.",
       },
     ],
   },
@@ -64,51 +65,42 @@ const divisionsData = {
     subtitle: "Architects of story who build worlds and characters",
     members: [
       {
-        name: "Sofia Ahmad",
+        name: "Coming Soon!",
         role: "Head Writer",
         bio: "Crafts compelling dialogue and character arcs that resonate with diverse audiences.",
       },
+    ],
+  },
+  public: {
+    title: "Public Relations & Sponsorship",
+    subtitle: "Connecting films with the world",
+    members: [
       {
-        name: "Michael Park",
-        role: "Writer",
-        bio: "Focuses on structure and thematic depth, bringing conceptual ideas to narrative life.",
+        name: "Coming Soon!",
+        role: "Public Relation Manager",
+        bio: "Manages external communication, media relations, and strategic partnerships with sponsors and collaborators.",
       },
     ],
   },
-  production: {
-    title: "Production",
-    subtitle: "The backbone of every project, managing logistics",
+  welfare: {
+    title: "Member Welfare",
+    subtitle: "Caring for the people behind the scenes",
     members: [
       {
-        name: "Rachel Kim",
-        role: "Producer",
-        bio: "Experienced in budget management and crew coordination, ensuring smooth production workflows.",
-      },
-      {
-        name: "Omar Hassan",
-        role: "Production Manager",
-        bio: "Handles scheduling, location scouting, and resource allocation for all major projects.",
-      },
-      {
-        name: "Nina Silva",
-        role: "Production Assistant",
-        bio: "Multi-tasker extraordinaire, supporting all aspects of production from pre to post.",
+        name: "Coming Soon!",
+        role: "Head of Member Welfare",
+        bio: "Ensures the well-being, comfort, and internal harmony of all organization members.",
       },
     ],
   },
-  creative: {
-    title: "Creative & Media",
-    subtitle: "Strategists who amplify our work through design and outreach",
+  resource: {
+    title: "Production Resources",
+    subtitle: "Managing equipment and logistics",
     members: [
       {
-        name: "Tyler Brooks",
-        role: "Creative Director",
-        bio: "Oversees visual identity and brand strategy, ensuring consistent aesthetic across all platforms.",
-      },
-      {
-        name: "Aria Patel",
-        role: "Social Media Manager",
-        bio: "Builds community engagement and shares behind-the-scenes content with our audience.",
+        name: "Achmad Zaky",
+        role: "Head of Production Resources",
+        bio: "Oversees equipment, logistics, and production resources for all filmmaking activities.",
       },
     ],
   },

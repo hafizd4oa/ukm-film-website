@@ -19,6 +19,8 @@ body {
   color: var(--off-white);
   line-height: 1.6;
   overflow-x: hidden;
+  margin: 0;
+  padding: 0;
 }
 
 h1,
@@ -523,6 +525,15 @@ section {
 
 .social-links a:hover {
   color: var(--warm);
+}
+
+/* Tambahkan gaya untuk teks "Website Under Development" */
+.under-development {
+  background-color: #d3d3d3; /* Warna abu-abu */
+  width: 100%; /* Lebar mengikuti 100% dari elemen induk */
+  text-align: center; /* Teks di tengah */
+  padding: 20px 0; /* Jarak atas dan bawah */
+  box-sizing: border-box; /* Memastikan padding tidak menambah lebar elemen */
 }
 
 /* Mobile */
